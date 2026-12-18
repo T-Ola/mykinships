@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+  <rect width="180" height="180" fill="#12170c"/>
+  <rect width="180" height="180" fill="#aab38e" filter="url(#grain)" opacity=".07"/>
+</svg>
