@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Welcome to MyKinships</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style type="text/css">
+    @font-face {
+      font-family: 'Abygaer';
+      src: local('Abygaer'),
+           url('fonts/Abygaer.woff2') format('woff2'),
+           url('fonts/Abygaer.woff') format('woff'),
+           url('fonts/Abygaer.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Reset — prevents background clipping on tall pages */
+    html, body {
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+      min-height: 100% !important;
+      height: auto !important;
+      background-color: #f4f5f0;
+      font-family: 'Poppins', Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      line-height: 28px;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td {
+      border-collapse: collapse;
+      border-spacing: 0;
+    }
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+      display: block;
+    }
+    a {
+      text-decoration: none;
+    }
+
+    /* Hero blend & overlap (keeps faces 100% clear) */
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      padding: 6px 24px 0 24px;
+      text-align: center;
+    }
+    .hero-media {
+      position: relative;
+      z-index: 1;
+      margin-top: -35%;
+      line-height: 0;
+      font-size: 0;
+      background-color: #ffffff;
+    }
+    .hero-top-blend {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 14%;
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff 40%, rgba(255, 255, 255, 0) 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .callout-overlap {
+      position: relative;
+      z-index: 3;
+      margin-top: -22%;
+    }
+
+    /* Responsive */
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .header-logo-td {
+        padding: 24px 16px 12px 16px !important;
+      }
+      .hero-copy {
+        padding: 4px 16px 0 16px !important;
+      }
+      .hero-heading-sm {
+        font-size: 28px !important;
+        line-height: 32px !important;
+      }
+      .hero-heading-lg {
+        font-size: 40px !important;
+        line-height: 44px !important;
+        margin-bottom: 8px !important;
+      }
+      .hero-subtitle {
+        font-size: 20px !important;
+        line-height: 26px !important;
+        margin-bottom: 16px !important;
+      }
+      .hero-media {
+        margin-top: -28% !important;
+      }
+      .callout-box-td {
+        padding: 0 16px 32px 16px !important;
+      }
+      .callout-inner {
+        padding: 24px 18px 26px 18px !important;
+      }
+      .section-td {
+        padding: 4px 16px 32px 16px !important;
+      }
+      .section-heading {
+        font-size: 26px !important;
+        line-height: 32px !important;
+      }
+      .feature-card-td {
+        padding: 16px !important;
+      }
+      .feature-col {
+        display: block !important;
+        width: 100% !important;
+        padding: 0 0 14px 0 !important;
+        text-align: center !important;
+      }
+      .feature-col-text {
+        display: block !important;
+        width: 100% !important;
+        padding: 0 !important;
+        text-align: left !important;
+      }
+      .feature-col-text-top {
+        display: block !important;
+        width: 100% !important;
+        padding: 0 0 14px 0 !important;
+        text-align: left !important;
+      }
+      .feature-img {
+        width: 100% !important;
+        max-width: 240px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+      }
+      .cta-btn {
+        display: block !important;
+        width: auto !important;
+        padding: 14px 20px !important;
+      }
+      .footer-padding {
+        padding: 24px 16px 32px 16px !important;
+      }
+      .footer-inner {
+        padding: 24px 16px 32px 16px !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f5f0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 28px;">
+
+  <!-- Outer Page Wrapper -->
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f4f5f0" style="width: 100%; background-color: #f4f5f0;">
+    <tr>
+      <td align="center" valign="top" style="padding: 0; background-color: #f4f5f0;">
+
+        <!-- Email Container (600px wide) -->
+        <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#557C29" style="width: 600px; max-width: 600px; background-color: #557C29; margin: 0 auto;">
+
+          <!-- 1. HEADER LOGO (Solid White) -->
+          <tr>
+            <td align="center" class="header-logo-td" bgcolor="#ffffff" style="background-color: #ffffff; padding: 30px 20px 16px 20px;">
+              <img src="images/blacklogo.png" alt="MyKinships" width="155" style="width: 155px; max-width: 100%; height: auto; display: block; margin: 0 auto;">
+            </td>
+          </tr>
+
+          <!-- 2. HERO SECTION (Solid White top blending seamlessly into uppermost image edge) -->
+          <tr>
+            <td align="center" valign="top" bgcolor="#ffffff" style="background-color: #ffffff; padding: 0;">
+
+              <!-- Copy sits above the hero photo (z-index: 2) -->
+              <div class="hero-copy">
+                <p class="hero-heading-sm" style="margin: 0; font-family: 'Abygaer', Georgia, serif; font-size: 38px; line-height: 42px; font-weight: 400; letter-spacing: 0.04em; color: #1c2110; text-transform: uppercase;">
+                  WELCOME TO
+                </p>
+                <h1 class="hero-heading-lg" style="margin: 0 0 10px 0; font-family: 'Abygaer', Georgia, serif; font-size: 58px; line-height: 60px; font-weight: 400; letter-spacing: 0.02em; color: #1c2110; text-transform: uppercase;">
+                  MYKINSHIPS
+                </h1>
+                <p class="hero-subtitle" style="margin: 0 0 22px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 28px; font-weight: 400; color: #1c2110;">
+                  Start your free 14-day trial and bring<br>your family's story together.
+                </p>
+
+                <!-- Hero Primary CTA -->
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto;">
+                  <tr>
+                    <td align="center" bgcolor="#557C29" style="border-radius: 10px; background-color: #557C29;">
+                      <a href="https://mykinships.com/trial" target="_blank" class="cta-btn" style="display: inline-block; padding: 15px 40px; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 24px; font-weight: 700; letter-spacing: 0.03em; color: #ffffff; text-transform: uppercase; border-radius: 10px; background-color: #557C29;">
+                        START MY FREE TRIAL
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+
+              <!-- Natural-ratio Hero Image (zero cropping; blend only touches top 14%) -->
+              <div class="hero-media">
+                <div class="hero-top-blend"></div>
+                <img src="images/oldcouples.png" alt="Family celebrating together outdoors" width="600" style="width: 100%; max-width: 600px; height: auto; display: block;">
+              </div>
+
+            </td>
+          </tr>
+
+          <!-- 3. GREEN CALLOUT CHECKLIST BOX -->
+          <tr>
+            <td align="center" class="callout-box-td" bgcolor="#557C29" style="background-color: #557C29; padding: 0 28px 36px 28px;">
+              <div class="callout-overlap">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#557C29" style="width: 100%; background-color: #557C29; border: 1.5px solid #ffffff; border-radius: 14px;">
+                  <tr>
+                    <td class="callout-inner" style="padding: 30px 28px 32px 28px;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="34" valign="top" style="padding: 4px 12px 16px 0;">
+                            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+                              <circle cx="11" cy="11" r="11" fill="#ffffff"/>
+                              <path d="M6.5 11.2L9.6 14.3L15.8 7.8" stroke="#557C29" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                          </td>
+                          <td valign="top" style="padding: 0 0 16px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 28px; font-weight: 400; color: #ffffff;">
+                            Start with one photo or one name.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="34" valign="top" style="padding: 4px 12px 16px 0;">
+                            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+                              <circle cx="11" cy="11" r="11" fill="#ffffff"/>
+                              <path d="M6.5 11.2L9.6 14.3L15.8 7.8" stroke="#557C29" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                          </td>
+                          <td valign="top" style="padding: 0 0 16px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 28px; font-weight: 400; color: #ffffff;">
+                            Invite a cousin to add the pictures you've never seen, or ask your mom to fill in the names you don't know.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="34" valign="top" style="padding: 4px 12px 24px 0;">
+                            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+                              <circle cx="11" cy="11" r="11" fill="#ffffff"/>
+                              <path d="M6.5 11.2L9.6 14.3L15.8 7.8" stroke="#557C29" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                          </td>
+                          <td valign="top" style="padding: 0 0 24px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 28px; font-weight: 400; color: #ffffff;">
+                            Bit by bit, your family's story comes together in one private place.
+                          </td>
+                        </tr>
+                      </table>
+
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto;">
+                        <tr>
+                          <td align="center" bgcolor="#ffffff" style="border-radius: 10px; background-color: #ffffff;">
+                            <a href="https://mykinships.com/start" target="_blank" class="cta-btn" style="display: inline-block; padding: 15px 32px; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 24px; font-weight: 700; letter-spacing: 0.03em; color: #557C29; text-transform: uppercase; border-radius: 10px; background-color: #ffffff;">
+                              START YOUR FAMILY STORY
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </td>
+          </tr>
+
+          <!-- 4. MORE THAN A PHOTO APP SECTION -->
+          <tr>
+            <td align="center" class="section-td" bgcolor="#557C29" style="background-color: #557C29; padding: 4px 24px 32px 24px;">
+              <h2 class="section-heading" style="margin: 0 0 24px 0; font-family: 'Abygaer', Georgia, serif; font-size: 32px; line-height: 38px; font-weight: 400; letter-spacing: 0.04em; color: #ffffff; text-transform: uppercase;">
+                MORE THAN A PHOTO APP
+              </h2>
+
+              <!-- Card Wrapper Table (unbroken #557C29 green between every card) -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#557C29" style="width: 100%; background-color: #557C29;">
+
+                <!-- Card 1 -->
+                <tr>
+                  <td bgcolor="#557C29" style="background-color: #557C29; padding: 0 0 18px 0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#2d5125" style="width: 100%; background-color: #2d5125; border-radius: 14px;">
+                      <tr>
+                        <td class="feature-card-td" style="padding: 16px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td class="feature-col" width="183" valign="middle" style="padding-right: 18px;">
+                                <img src="images/frames.png" alt="Family photos collage" width="165" class="feature-img" style="width: 165px; max-width: 100%; height: auto; border-radius: 8px; background-color: #ffffff; padding: 6px; box-sizing: border-box;">
+                              </td>
+                              <td class="feature-col-text" valign="middle" style="font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 27px; font-weight: 400; color: #ffffff;">
+                                <strong style="font-weight: 700;">All in one place:</strong> photos, a timeline for each person, your family tree and recipes.
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Card 2 -->
+                <tr>
+                  <td bgcolor="#557C29" style="background-color: #557C29; padding: 0 0 18px 0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#2d5125" style="width: 100%; background-color: #2d5125; border-radius: 14px;">
+                      <tr>
+                        <td class="feature-card-td" style="padding: 16px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td class="feature-col-text-top" valign="middle" style="padding-right: 18px; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 27px; font-weight: 400; color: #ffffff;">
+                                <strong style="font-weight: 700;">Private by default:</strong> only the people you invite can see what you add.
+                              </td>
+                              <td class="feature-col" width="165" valign="middle" align="right">
+                                <img src="images/manwithphone.png" alt="Man viewing family app privately on phone" width="165" class="feature-img" style="width: 165px; max-width: 100%; height: auto; border-radius: 8px;">
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Card 3 -->
+                <tr>
+                  <td bgcolor="#557C29" style="background-color: #557C29; padding: 0 0 18px 0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#2d5125" style="width: 100%; background-color: #2d5125; border-radius: 14px;">
+                      <tr>
+                        <td class="feature-card-td" style="padding: 16px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td class="feature-col" width="183" valign="middle" style="padding-right: 18px;">
+                                <img src="images/grouppicture.png" alt="Extended family gathered on porch" width="165" class="feature-img" style="width: 165px; max-width: 100%; height: auto; border-radius: 8px;">
+                              </td>
+                              <td class="feature-col-text" valign="middle" style="font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 27px; font-weight: 400; color: #ffffff;">
+                                <strong style="font-weight: 700;">Room for every family:</strong> step-parents, half-siblings, adopted children, second marriages and more.
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Card 4 -->
+                <tr>
+                  <td bgcolor="#557C29" style="background-color: #557C29; padding: 0 0 28px 0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#2d5125" style="width: 100%; background-color: #2d5125; border-radius: 14px;">
+                      <tr>
+                        <td class="feature-card-td" style="padding: 16px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td class="feature-col-text-top" valign="middle" style="padding-right: 18px; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 27px; font-weight: 400; color: #ffffff;">
+                                <strong style="font-weight: 700;">Build together:</strong> everyone you invite can add their photos and stories
+                              </td>
+                              <td class="feature-col" width="165" valign="middle" align="right">
+                                <img src="images/familydinner.png" alt="Family dinner gathering" width="165" class="feature-img" style="width: 165px; max-width: 100%; height: auto; border-radius: 8px;">
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+
+              <!-- Bottom White CTA Button -->
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto;">
+                <tr>
+                  <td align="center" bgcolor="#ffffff" style="border-radius: 10px; background-color: #ffffff;">
+                    <a href="https://mykinships.com/grow" target="_blank" class="cta-btn" style="display: inline-block; padding: 15px 38px; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 20px; line-height: 24px; font-weight: 700; letter-spacing: 0.03em; color: #557C29; text-transform: uppercase; border-radius: 10px; background-color: #ffffff;">
+                      GROW YOUR FAMILY TREE
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 5. GREEN-TO-FOOTER WAVE TRANSITION (#557C29 into #1c2110) -->
+          <tr>
+            <td align="center" valign="bottom" bgcolor="#557C29" style="background-color: #557C29; padding: 0; line-height: 0; font-size: 0;">
+              <svg viewBox="0 0 600 75" width="600" height="75" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 75px; margin-bottom: -2px;">
+                <rect x="0" y="0" width="600" height="75" fill="#557C29"/>
+                <path d="M0,18 C120,70 230,68 340,34 C435,5 520,8 600,30 L600,75 L0,75 Z" fill="#1c2110"/>
+              </svg>
+            </td>
+          </tr>
+
+          <!-- 6. FOOTER (Dark Textured Background meeting #557C29 cleanly) -->
+          <tr>
+            <td align="center" valign="top" class="footer-td" bgcolor="#1c2110" style="background-color: #1c2110; background-image: url('images/footer-texture.svg'); background-position: center bottom; background-size: cover; background-repeat: no-repeat; padding: 0;">
+
+              <div class="footer-inner" style="padding: 24px 24px 36px 24px; text-align: center;">
+                <!-- Footer Logo -->
+                <div style="position: relative; display: inline-block; width: 225px; max-width: 100%; margin: 0 auto 30px auto; line-height: 0; font-size: 0;">
+                  <img src="images/blacklogo.png" alt="MyKinships" width="225" style="width: 225px; max-width: 100%; height: auto; display: block;">
+                  <img src="images/blacklogo.png" alt="" aria-hidden="true" width="225" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block; filter: brightness(0) invert(1); -webkit-clip-path: polygon(25.4% 53.5%, 100% 53.5%, 100% 100%, 25.4% 100%); clip-path: polygon(25.4% 53.5%, 100% 53.5%, 100% 100%, 25.4% 100%); pointer-events: none;">
+                </div>
+
+                <!-- Social Icons (Facebook & Instagram) -->
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto 28px auto;">
+                  <tr>
+                    <td align="center" style="padding: 0 9px;">
+                      <a href="https://www.facebook.com/people/MyKinships/61578544875213/" target="_blank" aria-label="Facebook" style="display: inline-block; width: 40px; height: 40px; border: 1.5px solid #ffffff; border-radius: 50%; text-align: center; padding-top: 9px; box-sizing: border-box;">
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="#ffffff" aria-hidden="true" style="display: block; margin: 0 auto;">
+                          <path d="M14.2 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H8.1v3.2h2.7V21h3.4z"/>
+                        </svg>
+                      </a>
+                    </td>
+                    <td align="center" style="padding: 0 9px;">
+                      <a href="https://www.instagram.com/mykinships.co/" target="_blank" aria-label="Instagram" style="display: inline-block; width: 40px; height: 40px; border: 1.5px solid #ffffff; border-radius: 50%; text-align: center; padding-top: 9px; box-sizing: border-box;">
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto;">
+                          <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+                          <circle cx="12" cy="12" r="4"></circle>
+                          <circle cx="17.5" cy="6.5" r="0.9" fill="#ffffff" stroke="none"></circle>
+                        </svg>
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Address & Copyright -->
+                <p style="margin: 0 0 10px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 15px; line-height: 22px; font-weight: 400; color: #ffffff;">
+                  2435 Iron Point Rd, Folsom, CA 95630
+                </p>
+                <p style="margin: 0 0 14px 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 15px; line-height: 22px; font-weight: 400; color: #ffffff;">
+                  &copy; 2026, MyKinships
+                </p>
+
+                <!-- Legal Links -->
+                <p style="margin: 0; font-family: 'Poppins', Arial, Helvetica, sans-serif; font-size: 15px; line-height: 22px; font-weight: 400; color: #ffffff;">
+                  <a href="https://mykinships.net/privacy" target="_blank" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
+                  &nbsp;|&nbsp;
+                  <a href="https://mykinships.net/unsubscribe" target="_blank" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a>
+                  &nbsp;|&nbsp;
+                  <a href="https://mykinships.net/terms" target="_blank" style="color: #ffffff; text-decoration: underline;">Terms and Conditions</a>
+                </p>
+              </div>
+
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
